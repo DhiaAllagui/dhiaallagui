@@ -66,6 +66,11 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <img src="https://streak-stats.demolab.com?user=DhiaAllagui&hide_border=true&background=0b1020&stroke=1e293b&ring=22d3ee&fire=f472b6&currStreakLabel=22d3ee&sideLabels=a78bfa&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub streak" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake.svg" />
+</picture>
 
 </div>
 
