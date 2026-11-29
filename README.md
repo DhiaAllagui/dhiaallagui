@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./readme-assets/header.svg" width="100%" alt="Mohamed Dhia Allagui — Software Engineering Student" />
+<img src="./readme-assets/header.svg" width="100%" alt="Mohamed Dhia Allagui — Creative Developer &amp; Designer" />
 
 <br/>
 
@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-I'm **Mohamed Dhia Allagui**, a 2nd-year Computer Science Engineering student at **ESPRIT School of Engineering (ESE)**, passionate about **software systems architecture**, **backend development**, **web technologies** and **artificial intelligence**.
+I'm **Mohamed Dhia Allagui**, a 4th-year Software Systems Architecture student at **ESPRIT School of Engineering (ESE)**, passionate about **design**, **web & mobile development** and **software architecture**.
 
 I love turning ideas into **well-structured systems**: clean APIs, solid data models and code that's easy to grow. Every project is a chance to level up, from classroom assignments to real-world apps. 🚀
 
@@ -24,34 +24,34 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 <table>
   <tr>
     <td><b>💻 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,py,cpp,php,js,ts,html,css&perline=8" alt="java,py,cpp,php,js,ts,html,css" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,c,cpp&perline=8" alt="html,css,js,ts,php,java,c,cpp" /></td>
   </tr>
   <tr>
     <td><b>🧩 Frameworks</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,symfony,nodejs,express,react,angular&perline=8" alt="spring,symfony,nodejs,express,react,angular" /></td>
+    <td><img src="https://skillicons.dev/icons?i=symfony,react,vite,tailwind&perline=8" alt="symfony,react,vite,tailwind" /></td>
   </tr>
   <tr>
-    <td><b>🗄️ Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=8" alt="mysql,postgres,mongodb,redis" /></td>
+    <td><b>📱 Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=androidstudio&perline=8" alt="androidstudio" /></td>
   </tr>
   <tr>
-    <td><b>☁️ DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins,git,linux&perline=8" alt="docker,kubernetes,githubactions,jenkins,git,linux" /></td>
+    <td><b>🗄️ Data & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,git,github,linux&perline=8" alt="mysql,git,github,linux" /></td>
   </tr>
   <tr>
-    <td><b>🤖 AI & Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&perline=8" alt="sklearn,tensorflow,pytorch,opencv" /></td>
+    <td><b>🎨 Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai&perline=8" alt="figma,ps,ai" /></td>
   </tr>
   <tr>
-    <td><b>🎨 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=vscode,idea,postman,figma&perline=8" alt="vscode,idea,postman,figma" /></td>
+    <td><b>🎬 Video</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pr,ae&perline=8" alt="pr,ae" /></td>
   </tr>
 </table>
 </div>
 
 ## 🏗️ What I build
 
-<img src="./readme-assets/architecture.svg" width="100%" alt="Animated architecture diagram: web clients, REST API gateway, backend services, AI engine, auth &amp; security, relational/NoSQL databases, all containerised with Docker and CI/CD" />
+<img src="./readme-assets/architecture.svg" width="100%" alt="Animated architecture diagram: web and mobile clients, REST API, backend services, media pipeline, auth &amp; security and databases" />
 
 ## 📚 Currently learning
 
@@ -78,6 +78,7 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/med-dhia-allagui-80123a280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:allaguimeddhia@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://dhiaallagui.github.io/dhiaallagui/"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/DhiaAllagui"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
