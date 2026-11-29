@@ -1456,6 +1456,164 @@ button:focus-visible,
   .work-head, .services-head{ flex-direction:column; align-items:flex-start; }
 }
 
+
+/* =========================================================
+   SHARED (new sections)
+========================================================= */
+.split-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:32px 60px; flex-wrap:wrap; }
+.split-intro{ color: var(--muted); max-width: 430px; font-size: 1rem; line-height: 1.7; }
+.live-pill{
+  display:inline-flex; align-items:center; gap:6px; margin-left:8px; padding:2px 8px;
+  border:1px solid var(--accent-dim); border-radius:99px; color:var(--accent);
+  font-size:10px; letter-spacing:.14em; text-transform:uppercase; font-weight:600; vertical-align:middle;
+}
+.live-pill::before, .arch-dot, .tl-item.is-now::before{
+  animation: pingDot 2.4s var(--ease) infinite;
+}
+.live-pill::before{ content:''; width:5px; height:5px; border-radius:50%; background:var(--accent); }
+@keyframes pingDot{
+  0%{ box-shadow: 0 0 0 0 rgba(221,224,63,.55); }
+  70%,100%{ box-shadow: 0 0 0 9px rgba(221,224,63,0); }
+}
+
+/* =========================================================
+   HOW I BUILD (architecture)
+========================================================= */
+.arch{ position:relative; margin-top: 72px; display:grid; gap: 64px; }
+.arch-wires{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; z-index:0; }
+.arch-wire{ fill:none; stroke: var(--line-strong); stroke-width:1.2; }
+.arch-flow{ fill:none; stroke: var(--accent); stroke-width:1.4; stroke-dasharray: 3 9; opacity:.38;
+  animation: archFlow 1.3s linear infinite; transition: opacity var(--dur) var(--ease); }
+@keyframes archFlow{ to{ stroke-dashoffset: -24; } }
+.arch-packet{ fill: var(--accent); transition: opacity var(--dur) var(--ease); }
+.arch.has-focus .arch-flow{ opacity:.07; }
+.arch.has-focus .arch-packet{ opacity:.12; }
+.arch.has-focus .arch-flow.is-on{ opacity:.95; }
+.arch.has-focus .arch-packet.is-on{ opacity:1; }
+.arch-row{ position:relative; z-index:1; display:flex; justify-content:center; }
+.arch-cols{ position:relative; z-index:1; display:grid; grid-template-columns: repeat(3, 1fr); gap: clamp(48px, 9vw, 150px); align-items:center; }
+.arch-col{ display:grid; gap: 22px; align-content:center; }
+.arch-col-label{ font-size:11px; letter-spacing:.2em; text-transform:uppercase; color: var(--muted-dim); font-weight:600; }
+.arch-node{
+  position:relative; background: var(--surface); border:1px solid var(--line-strong); border-radius:14px;
+  padding: 20px 22px 22px;
+  transition: border-color var(--dur) var(--ease), background var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.arch-row .arch-node{ width: min(100%, 560px); }
+.arch-node:hover, .arch-node:focus-visible, .arch-node.is-on{
+  border-color: var(--accent); background: var(--surface-2);
+  box-shadow: 0 0 0 4px var(--accent-dim), 0 24px 60px -30px rgba(221,224,63,.35);
+}
+.arch-node-top{ display:flex; align-items:center; gap:8px; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color: var(--accent); font-weight:600; }
+.arch-dot{ width:6px; height:6px; border-radius:50%; background: var(--accent); }
+.arch-node h3{ font-size: 1.25rem; margin-top: 10px; }
+.arch-desc{ color: var(--muted); font-size: .9rem; margin-top: 6px; line-height:1.55; }
+.arch-tools{ display:flex; flex-wrap:wrap; gap: 8px; margin-top: 14px; }
+.arch-tools span{ display:inline-flex; align-items:center; gap:6px; font-size:12px; color: var(--text); border:1px solid var(--line); border-radius:99px; padding: 4px 10px; }
+.arch-tools img{ width:12px; height:12px; }
+
+/* =========================================================
+   JOURNEY (timeline)
+========================================================= */
+.timeline-wrap{ position:relative; margin-top: 80px; --tl-x: 228px; }
+.timeline-wrap::before, .timeline-progress{
+  content:''; position:absolute; left: var(--tl-x); top: 8px; bottom: 8px; width:1px; background: var(--line-strong);
+}
+.timeline-progress{ background: var(--accent); transform-origin: top; transform: scaleY(0); transition: transform 200ms linear; }
+.timeline{ list-style:none; margin:0; padding:0; }
+.tl-item{ position:relative; display:grid; grid-template-columns: 200px 1fr; gap: 0 56px; padding-bottom: 64px; }
+.tl-item:last-child{ padding-bottom: 0; }
+.tl-item::before{
+  content:''; position:absolute; left: calc(var(--tl-x) - 6px); top: 10px; width:13px; height:13px; border-radius:50%;
+  background: var(--bg); border:2px solid var(--line-strong); box-sizing:border-box;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.tl-item.in-view::before{ border-color: var(--accent); }
+.tl-item.is-lit::before{ background: var(--accent); }
+.tl-date{
+  font-family: var(--font-display); font-weight:600; text-align:right; line-height:1;
+  font-size: clamp(1.7rem, 3.4vw, 2.5rem); letter-spacing:-.02em;
+  color: transparent; -webkit-text-stroke: 1px rgba(245,245,245,.35);
+  transition: color 700ms var(--ease), -webkit-text-stroke-color 700ms var(--ease);
+}
+.tl-item.is-lit .tl-date{ color: var(--text); -webkit-text-stroke-color: transparent; }
+.tl-item.is-now .tl-date{ color: var(--accent); -webkit-text-stroke-color: transparent; }
+.tl-kicker{ font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color: var(--accent); font-weight:600; }
+.tl-body h3{ font-size: clamp(1.3rem, 2.2vw, 1.65rem); margin-top: 8px; }
+.tl-body p.tl-text{ color: var(--muted); margin-top: 10px; max-width: 580px; line-height:1.7; }
+.tl-tags{ display:flex; flex-wrap:wrap; gap: 8px; margin-top: 16px; }
+.tl-tags span{ font-size:12px; color: var(--muted); border:1px solid var(--line); border-radius:99px; padding: 4px 11px; }
+
+/* =========================================================
+   GITHUB
+========================================================= */
+.gh-grid{ display:grid; grid-template-columns: 1.05fr .95fr; gap: 22px; margin-top: 72px; }
+.gh-card{ background: var(--surface); border:1px solid var(--line); border-radius:18px; padding: clamp(22px, 3vw, 32px); min-width:0;  display:flex; flex-direction:column; }
+.gh-metrics{ flex:1; grid-auto-rows: 1fr; }
+.gh-wide{ grid-column: 1 / -1; }
+.gh-card-top{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom: 22px; }
+.gh-card-title{ font-family: var(--font-display); font-size: 1.05rem; font-weight:500; display:flex; align-items:center; gap:10px; }
+.gh-muted{ color: var(--muted-dim); font-size: .85rem; }
+.gh-metrics{ display:grid; grid-template-columns: repeat(2, 1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); }
+.gh-metric{ padding: 22px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+.gh-metric-num{ display:block; font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight:600; color: var(--accent); line-height:1.1; }
+.gh-metric-label{ display:block; color: var(--muted); font-size:.85rem; margin-top:6px; }
+.gh-repos{ list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+.gh-repo a{
+  display:grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 15px 4px; border-bottom:1px solid var(--line);
+  transition: padding var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.gh-repo a:hover, .gh-repo a:focus-visible{ padding-left: 12px; color: var(--accent); }
+.gh-repo-name{ font-family: var(--font-display); font-size: 1.02rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.gh-repo-when{ color: var(--muted-dim); font-size: .8rem; text-align:right; white-space:nowrap; }
+.gh-repo-meta{ grid-column: 1 / -1; color: var(--muted); font-size: .82rem; display:flex; align-items:center; gap:8px; }
+.gh-lang-dot{ width:8px; height:8px; border-radius:50%; background: var(--accent); flex-shrink:0; }
+.gh-snake{ display:block; width:100%; height:auto; }
+.spin{ width:14px; height:14px; border-radius:50%; border:2px solid var(--line-strong); border-top-color: var(--accent); animation: spin 1s linear infinite; flex-shrink:0; }
+@keyframes spin{ to{ transform: rotate(360deg); } }
+.learn-track{ position:relative; display:grid; grid-template-columns: repeat(7, 1fr); gap: 8px; padding-top: 6px; }
+.learn-track::before, .learn-progress{
+  content:''; position:absolute; top: 28px; left: calc(100% / 14); right: calc(100% / 14); height:2px; background: var(--line); border-radius:2px;
+}
+.learn-progress{ background: var(--accent); right:auto; width: 0; transition: width 700ms var(--ease), opacity 400ms; box-shadow: 0 0 12px rgba(221,224,63,.6); }
+.learn-step{ position:relative; display:flex; flex-direction:column; align-items:center; text-align:center; gap: 14px; }
+.learn-node{
+  position:relative; z-index:1; width:46px; height:46px; border-radius:50%; display:grid; place-items:center;
+  background: var(--bg); border:2px solid var(--line-strong); color: var(--muted-dim);
+  font-family: var(--font-display); font-size: 12px; font-weight:700; letter-spacing:.04em;
+  transition: border-color 400ms var(--ease), color 400ms var(--ease), box-shadow 400ms var(--ease);
+}
+.learn-step.is-lit .learn-node{ border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 6px var(--accent-dim); }
+.learn-label{ color: var(--muted); font-size: .82rem; line-height:1.35; }
+.learn-step.is-lit .learn-label{ color: var(--text); }
+
+/* stats upgrade */
+.stat-num.stat-inf{ display:inline-block; animation: infBreath 3.2s ease-in-out infinite; }
+@keyframes infBreath{ 0%,100%{ transform: scale(1); } 50%{ transform: scale(1.12); } }
+
+@media (max-width: 1024px){
+  .gh-grid{ grid-template-columns: 1fr; }
+}
+@media (max-width: 860px){
+  .arch-wires{ display:none; }
+  .arch{ gap: 22px; padding-left: 22px; border-left: 1px dashed var(--line-strong); }
+  .arch-cols{ grid-template-columns: 1fr; gap: 22px; }
+  .arch-row{ justify-content: stretch; }
+  .arch-row .arch-node{ width: 100%; }
+  .learn-track{ grid-template-columns: repeat(4, 1fr); row-gap: 26px; }
+  .learn-track::before, .learn-progress{ display:none; }
+}
+@media (max-width: 768px){
+  .timeline-wrap{ --tl-x: 6px; }
+  .tl-item{ grid-template-columns: 1fr; padding-left: 36px; gap: 10px; padding-bottom: 48px; }
+  .tl-date{ text-align:left; font-size: 1.7rem; }
+  .tl-item::before{ top: 6px; }
+}
+@media (max-width: 480px){
+  .learn-track{ grid-template-columns: repeat(2, 1fr); }
+  .gh-metrics{ grid-template-columns: 1fr 1fr; }
+}
+
 /* No horizontal overflow guard */
 html, body{ max-width: 100%; overflow-x: hidden; }
 </style>
@@ -1477,6 +1635,8 @@ html, body{ max-width: 100%; overflow-x: hidden; }
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#github">GitHub</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -1493,6 +1653,8 @@ html, body{ max-width: 100%; overflow-x: hidden; }
   <a href="#work" class="mobile-link">Work</a>
   <a href="#about" class="mobile-link">About</a>
   <a href="#services" class="mobile-link">Services</a>
+  <a href="#journey" class="mobile-link">Journey</a>
+  <a href="#github" class="mobile-link">GitHub</a>
   <a href="#contact" class="mobile-link">Contact</a>
   <a href="#contact" class="nav-cta mobile-link">Let's Talk ↗</a>
 </div>
@@ -1744,11 +1906,87 @@ html, body{ max-width: 100%; overflow-x: hidden; }
 </section>
 
 <!-- =========================
+     HOW I BUILD
+========================= -->
+<section class="section" id="build" aria-labelledby="build-heading">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <p class="eyebrow reveal">04 — How I Build</p>
+        <h2 class="services-headline reveal" id="build-heading">From pixels to production.</h2>
+      </div>
+      <p class="split-intro reveal">How my web and mobile projects fit together, from the first Figma frame to a live deploy. Hover any block to trace its connections.</p>
+    </div>
+
+    <div class="arch reveal" id="arch">
+      <svg class="arch-wires" aria-hidden="true"></svg>
+      <div class="arch-row">
+        <div class="arch-node" data-node="design" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Design</p>
+          <h3>Design system</h3>
+          <p class="arch-desc">Wireframes, visual direction and UI kits before a single line of code.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/Figma_white.svg" alt="" aria-hidden="true">Figma</span><span><img src="assets/whiteicons/AdobePhotoshop_white.svg" alt="" aria-hidden="true">Photoshop</span><span><img src="assets/whiteicons/AdobeIllustrator_white.svg" alt="" aria-hidden="true">Illustrator</span></div>
+        </div>
+      </div>
+      <div class="arch-cols">
+        <div class="arch-col">
+          <span class="arch-col-label">Clients</span>
+          <div class="arch-node" data-node="web" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Frontend</p>
+          <h3>Web app</h3>
+          <p class="arch-desc">Responsive, animated interfaces that feel fast.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/HTML5_white.svg" alt="" aria-hidden="true">HTML</span><span><img src="assets/whiteicons/CSS3_white.svg" alt="" aria-hidden="true">CSS</span><span><img src="assets/whiteicons/JavaScript_white.svg" alt="" aria-hidden="true">JavaScript</span><span>React</span></div>
+        </div>
+          <div class="arch-node" data-node="mobile" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Mobile</p>
+          <h3>Android app</h3>
+          <p class="arch-desc">Companion apps with a polished, native feel.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/Java_white.svg" alt="" aria-hidden="true">Java</span><span><img src="assets/whiteicons/Android_white.svg" alt="" aria-hidden="true">Android</span></div>
+        </div>
+        </div>
+        <div class="arch-col">
+          <span class="arch-col-label">Server</span>
+          <div class="arch-node" data-node="api" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Backend</p>
+          <h3>API &amp; business logic</h3>
+          <p class="arch-desc">Routing, authentication and the rules that run the product.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/PHP_white.svg" alt="" aria-hidden="true">PHP</span><span><img src="assets/whiteicons/Symfony_white.svg" alt="" aria-hidden="true">Symfony</span><span><img src="assets/whiteicons/Java_white.svg" alt="" aria-hidden="true">Java</span></div>
+        </div>
+        </div>
+        <div class="arch-col">
+          <span class="arch-col-label">Storage</span>
+          <div class="arch-node" data-node="db" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Data</p>
+          <h3>MySQL database</h3>
+          <p class="arch-desc">Relational schemas designed for clean, fast queries.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/MySQL_white.svg" alt="" aria-hidden="true">MySQL</span></div>
+        </div>
+          <div class="arch-node" data-node="media" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Media</p>
+          <h3>Assets &amp; media</h3>
+          <p class="arch-desc">Optimised WebP images, video and documents.</p>
+          <div class="arch-tools"><span>WebP</span><span>Video</span><span>PDF</span></div>
+        </div>
+        </div>
+      </div>
+      <div class="arch-row">
+        <div class="arch-node" data-node="ship" tabindex="0">
+          <p class="arch-node-top"><span class="arch-dot"></span>Ship</p>
+          <h3>Version, deploy, go live</h3>
+          <p class="arch-desc">Everything lives in Git and ships from GitHub — including this site.</p>
+          <div class="arch-tools"><span><img src="assets/whiteicons/Git_white.svg" alt="" aria-hidden="true">Git</span><span><img src="assets/whiteicons/Github_white.svg" alt="" aria-hidden="true">GitHub</span><span><img src="assets/whiteicons/Linux_white.svg" alt="" aria-hidden="true">Linux</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
      TOOLBOX
 ========================= -->
 <section class="section" id="toolbox" aria-labelledby="toolbox-heading">
   <div class="container">
-    <p class="eyebrow reveal">04 — Toolbox</p>
+    <p class="eyebrow reveal">05 — Toolbox</p>
     <h2 class="services-headline reveal" id="toolbox-heading">Tools &amp; technologies I work with.</h2>
 
     <div class="toolbox-groups">
@@ -1802,23 +2040,31 @@ html, body{ max-width: 100%; overflow-x: hidden; }
   <div class="container">
     <div class="about-grid">
       <div>
-        <p class="eyebrow reveal">05 — About Me</p>
+        <p class="eyebrow reveal">06 — About Me</p>
         <h2 class="about-headline reveal" id="about-heading">Creative by nature.<br>Technical by choice.</h2>
         <p class="about-text reveal">I'm currently a 4th year Software Systems Architecture student at ESPRIT (École Supérieure Privée d'Ingénierie et de Technologies), while developing my skills across design, development and multimedia.</p>
         <p class="about-text reveal">I enjoy building things from scratch and learning how different creative and technical disciplines can work together.</p>
       </div>
 
-      <div class="stats reveal">
+      <div class="stats reveal" id="aboutStats">
         <div class="stat">
-          <span class="stat-num">05+</span>
+          <span class="stat-num" data-count="5" data-suffix="+">05+</span>
           <span class="stat-label">Years learning &amp; creating</span>
         </div>
         <div class="stat">
-          <span class="stat-num">06+</span>
+          <span class="stat-num" data-count="20" data-source="projects">20</span>
+          <span class="stat-label">Projects in this portfolio</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="18" data-source="repos">18</span>
+          <span class="stat-label">Public repos on GitHub <span class="live-pill">live</span></span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="6" data-suffix="+">06+</span>
           <span class="stat-label">Core disciplines / areas</span>
         </div>
         <div class="stat">
-          <span class="stat-num">∞</span>
+          <span class="stat-num stat-inf">∞</span>
           <span class="stat-label">Ideas to build</span>
         </div>
       </div>
@@ -1849,6 +2095,150 @@ html, body{ max-width: 100%; overflow-x: hidden; }
           <span class="process-num">04</span>
           <h3 class="process-title">Refine</h3>
           <p class="process-desc">Polish details, interactions and final presentation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     JOURNEY
+========================= -->
+<section class="section" id="journey" aria-labelledby="journey-heading">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <p class="eyebrow reveal">07 — Journey</p>
+        <h2 class="services-headline reveal" id="journey-heading">The road so far.</h2>
+      </div>
+      <p class="split-intro reveal">From the first poster to client sites on three continents — the milestones that shaped how I design and build.</p>
+    </div>
+
+    <div class="timeline-wrap" id="timeline">
+      <span class="timeline-progress" aria-hidden="true"></span>
+      <ol class="timeline">
+        <li class="tl-item reveal">
+          <div class="tl-date">2021</div>
+          <div class="tl-body">
+            <p class="tl-kicker">Design &amp; video</p>
+            <h3>Where it started</h3>
+            <p class="tl-text">Posters, branding and video edits — teaching myself Photoshop, Illustrator and Premiere one project at a time.</p>
+            <div class="tl-tags"><span>Photoshop</span><span>Illustrator</span><span>Premiere Pro</span></div>
+          </div>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-date">2023</div>
+          <div class="tl-body">
+            <p class="tl-kicker">ESPRIT</p>
+            <h3>Engineering school</h3>
+            <p class="tl-text">Started my engineering studies at ESPRIT, pushed my first code to GitHub, and built university projects like Athleo, a Symfony football-management platform.</p>
+            <div class="tl-tags"><span>C / C++</span><span>Java</span><span>PHP</span><span>Symfony</span></div>
+          </div>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-date">Apr 2026</div>
+          <div class="tl-body">
+            <p class="tl-kicker">Web</p>
+            <h3>First wave of websites</h3>
+            <p class="tl-text">A run of e-commerce and business sites — sneaker stores, a fashion boutique and a car dealership — designed, built and put live.</p>
+            <div class="tl-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-date">Aug 2026</div>
+          <div class="tl-body">
+            <p class="tl-kicker">Events</p>
+            <h3>Street &amp; Fast Food Fest</h3>
+            <p class="tl-text">Website, companion app, posters and sponsorship documents for a Tunisian food festival — and the launch of this portfolio.</p>
+            <div class="tl-tags"><span>Web</span><span>Mobile</span><span>Design</span></div>
+          </div>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-date">Sep 2026</div>
+          <div class="tl-body">
+            <p class="tl-kicker">Clients</p>
+            <h3>International work</h3>
+            <p class="tl-text">Tagine Beverly Hills in Los Angeles, and COMCOM Group International: a trilingual React site with full right-to-left support.</p>
+            <div class="tl-tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>TypeScript</span></div>
+          </div>
+        </li>
+        <li class="tl-item reveal is-now">
+          <div class="tl-date">Now</div>
+          <div class="tl-body">
+            <p class="tl-kicker">4th year</p>
+            <h3>Software Systems Architecture</h3>
+            <p class="tl-text">Specialising in software systems architecture at ESPRIT while taking on design and development work.</p>
+            <div class="tl-tags"><span>Architecture</span><span>Java</span><span>Symfony</span></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     GITHUB
+========================= -->
+<section class="section" id="github" aria-labelledby="github-heading">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <p class="eyebrow reveal">08 — Open Source</p>
+        <h2 class="services-headline reveal" id="github-heading">Building in public.</h2>
+      </div>
+      <div class="reveal">
+        <p class="split-intro">Client sites, demos and coursework — most of what I make lives on GitHub. Here's what's happening there right now.</p>
+        <a href="https://github.com/DhiaAllagui" class="btn" target="_blank" rel="noopener" style="margin-top:22px;">Follow on GitHub <span class="arrow">↗</span></a>
+      </div>
+    </div>
+
+    <div class="gh-grid">
+      <div class="gh-card reveal">
+        <div class="gh-card-top">
+          <p class="gh-card-title"><img src="assets/whiteicons/Github_white.svg" alt="" aria-hidden="true" width="16" height="16">@DhiaAllagui <span class="live-pill">live</span></p>
+        </div>
+        <div class="gh-metrics">
+          <div class="gh-metric"><span class="gh-metric-num" data-gh="repos">18</span><span class="gh-metric-label">Public repositories</span></div>
+          <div class="gh-metric"><span class="gh-metric-num" data-gh="followers">3</span><span class="gh-metric-label">Followers</span></div>
+          <div class="gh-metric"><span class="gh-metric-num" data-gh="lang">HTML</span><span class="gh-metric-label">Most-used language</span></div>
+          <div class="gh-metric"><span class="gh-metric-num" data-gh="since">2023</span><span class="gh-metric-label">On GitHub since</span></div>
+        </div>
+      </div>
+
+      <div class="gh-card reveal">
+        <div class="gh-card-top">
+          <p class="gh-card-title">Recently updated</p>
+          <span class="gh-muted">latest pushes</span>
+        </div>
+        <ul class="gh-repos" id="ghRepos">
+          <li class="gh-repo"><a href="https://github.com/DhiaAllagui?tab=repositories" target="_blank" rel="noopener"><span class="gh-repo-name">See all repositories</span><span class="gh-repo-when">↗</span></a></li>
+        </ul>
+      </div>
+
+      <div class="gh-card gh-wide reveal">
+        <div class="gh-card-top">
+          <p class="gh-card-title">Contribution snake</p>
+          <span class="gh-muted">redrawn every 12 hours from my commits</span>
+        </div>
+        <img class="gh-snake" id="ghSnake" loading="lazy" alt="Animated snake eating my GitHub contribution graph"
+             src="https://raw.githubusercontent.com/DhiaAllagui/dhiaallagui/output/github-snake-lime.svg"
+             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/DhiaAllagui/dhiaallagui/output/github-snake-dark.svg'">
+      </div>
+
+      <div class="gh-card gh-wide reveal">
+        <div class="gh-card-top">
+          <p class="gh-card-title"><span class="spin" aria-hidden="true"></span>learning-pipeline</p>
+          <span class="gh-muted">run #∞ · in progress</span>
+        </div>
+        <div class="learn-track" id="learnTrack">
+          <span class="learn-progress" aria-hidden="true"></span>
+          <div class="learn-step"><span class="learn-node">ARC</span><span class="learn-label">Systems<br>Architecture</span></div>
+          <div class="learn-step"><span class="learn-node">CLD</span><span class="learn-label">Cloud &amp;<br>DevOps</span></div>
+          <div class="learn-step"><span class="learn-node">DKR</span><span class="learn-label">Docker &amp;<br>Containers</span></div>
+          <div class="learn-step"><span class="learn-node">DST</span><span class="learn-label">Distributed<br>Systems</span></div>
+          <div class="learn-step"><span class="learn-node">AI</span><span class="learn-label">Artificial<br>Intelligence</span></div>
+          <div class="learn-step"><span class="learn-node">SEC</span><span class="learn-label">Secure<br>Development</span></div>
+          <div class="learn-step"><span class="learn-node">DAT</span><span class="learn-label">Data<br>Architecture</span></div>
         </div>
       </div>
     </div>
@@ -2924,6 +3314,220 @@ html, body{ max-width: 100%; overflow-x: hidden; }
     }
   })();
 
+})();
+</script>
+
+<script>
+/* =========================================================
+   NEW SECTIONS: architecture wires, timeline, counters, GitHub
+========================================================= */
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var USER = 'DhiaAllagui';
+
+  /* ---------- How I Build: wires between nodes ---------- */
+  var arch = document.getElementById('arch');
+  if(arch){
+    var svg = arch.querySelector('.arch-wires');
+    var NS = 'http://www.w3.org/2000/svg';
+    var links = [['design','web'],['web','api'],['mobile','api'],['api','db'],['api','media'],['api','ship']];
+    var byId = function(id){ return arch.querySelector('[data-node="' + id + '"]'); };
+
+    var draw = function(){
+      if(getComputedStyle(svg).display === 'none') return;
+      var box = arch.getBoundingClientRect();
+      svg.setAttribute('viewBox', '0 0 ' + box.width + ' ' + box.height);
+      while(svg.firstChild) svg.removeChild(svg.firstChild);
+      links.forEach(function(l, i){
+        var a = byId(l[0]).getBoundingClientRect(), b = byId(l[1]).getBoundingClientRect();
+        var ax = a.left - box.left, ay = a.top - box.top, bx = b.left - box.left, by = b.top - box.top;
+        var acx = ax + a.width / 2, acy = ay + a.height / 2, bcx = bx + b.width / 2, bcy = by + b.height / 2;
+        var d, sideBySide = bx >= ax + a.width - 2 || bx + b.width <= ax + 2;
+        if(sideBySide && Math.abs(bcy - acy) < Math.max(a.height, b.height) * 1.6){
+          var sx = bcx > acx ? ax + a.width : ax, ex = bcx > acx ? bx : bx + b.width, mx = (sx + ex) / 2;
+          d = 'M' + sx + ' ' + acy + ' C' + mx + ' ' + acy + ' ' + mx + ' ' + bcy + ' ' + ex + ' ' + bcy;
+        } else {
+          var sy = bcy > acy ? ay + a.height : ay, ey = bcy > acy ? by : by + b.height, my = (sy + ey) / 2;
+          d = 'M' + acx + ' ' + sy + ' C' + acx + ' ' + my + ' ' + bcx + ' ' + my + ' ' + bcx + ' ' + ey;
+        }
+        var base = document.createElementNS(NS, 'path');
+        base.setAttribute('d', d); base.setAttribute('class', 'arch-wire');
+        var flow = document.createElementNS(NS, 'path');
+        flow.setAttribute('d', d); flow.setAttribute('class', 'arch-flow'); flow.setAttribute('id', 'archWire' + i);
+        flow.dataset.a = l[0]; flow.dataset.b = l[1];
+        svg.appendChild(base); svg.appendChild(flow);
+        if(!reduced){
+          [0, 1].forEach(function(k){
+            var c = document.createElementNS(NS, 'circle');
+            c.setAttribute('r', '3.2'); c.setAttribute('class', 'arch-packet');
+            c.dataset.a = l[0]; c.dataset.b = l[1];
+            var m = document.createElementNS(NS, 'animateMotion');
+            m.setAttribute('dur', (2.4 + (i % 3) * 0.35) + 's');
+            m.setAttribute('begin', (-(i * 0.7 + k * 1.3)) + 's');
+            m.setAttribute('repeatCount', 'indefinite');
+            if(k === 1){ m.setAttribute('keyPoints', '1;0'); m.setAttribute('keyTimes', '0;1'); m.setAttribute('calcMode', 'linear'); }
+            var mp = document.createElementNS(NS, 'mpath');
+            mp.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#archWire' + i);
+            mp.setAttribute('href', '#archWire' + i);
+            m.appendChild(mp); c.appendChild(m); svg.appendChild(c);
+          });
+        }
+      });
+    };
+
+    var queued = false;
+    var redraw = function(){ if(queued) return; queued = true; requestAnimationFrame(function(){ queued = false; draw(); }); };
+    if('ResizeObserver' in window){ new ResizeObserver(redraw).observe(arch); }
+    window.addEventListener('resize', redraw);
+    if(document.fonts && document.fonts.ready){ document.fonts.ready.then(redraw); }
+    redraw();
+
+    var focusNode = function(id){
+      arch.classList.toggle('has-focus', !!id);
+      arch.querySelectorAll('.arch-node').forEach(function(n){ n.classList.toggle('is-on', n.dataset.node === id); });
+      svg.querySelectorAll('.arch-flow, .arch-packet').forEach(function(el){
+        el.classList.toggle('is-on', !!id && (el.dataset.a === id || el.dataset.b === id));
+      });
+    };
+    arch.querySelectorAll('.arch-node').forEach(function(n){
+      n.addEventListener('mouseenter', function(){ focusNode(n.dataset.node); });
+      n.addEventListener('focus', function(){ focusNode(n.dataset.node); });
+      n.addEventListener('mouseleave', function(){ focusNode(null); });
+      n.addEventListener('blur', function(){ focusNode(null); });
+    });
+  }
+
+  /* ---------- Journey: scroll-linked progress line ---------- */
+  var tl = document.getElementById('timeline');
+  if(tl){
+    var bar = tl.querySelector('.timeline-progress');
+    var items = tl.querySelectorAll('.tl-item');
+    var tick = false;
+    var update = function(){
+      tick = false;
+      var r = tl.getBoundingClientRect(), mark = window.innerHeight * 0.62;
+      var p = Math.max(0, Math.min(1, (mark - r.top) / r.height));
+      bar.style.transform = 'scaleY(' + p.toFixed(4) + ')';
+      items.forEach(function(it){ it.classList.toggle('is-lit', it.getBoundingClientRect().top + 16 < mark); });
+    };
+    window.addEventListener('scroll', function(){ if(!tick){ tick = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
+  /* ---------- Counters ---------- */
+  var pad2 = function(n){ return n < 10 ? '0' + n : String(n); };
+  var countTo = function(el, target){
+    var suffix = el.dataset.suffix || '';
+    var from = parseInt(el.dataset.shown || '0', 10);
+    el.dataset.shown = target;
+    if(reduced){ el.textContent = pad2(target) + suffix; return; }
+    var t0 = null, dur = 1400;
+    var step = function(ts){
+      if(!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pad2(Math.round(from + (target - from) * e)) + suffix;
+      if(k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  var stats = document.getElementById('aboutStats');
+  var statsSeen = false;
+  var setStat = function(source, value){
+    if(!stats || !(value > 0)) return;
+    var el = stats.querySelector('[data-source="' + source + '"]');
+    if(!el) return;
+    el.dataset.count = value;
+    if(statsSeen) countTo(el, value);
+  };
+  if(stats){
+    var startCounters = function(){
+      statsSeen = true;
+      stats.querySelectorAll('[data-count]').forEach(function(el){ countTo(el, parseInt(el.dataset.count, 10)); });
+    };
+    stats.querySelectorAll('[data-count]').forEach(function(el){ el.textContent = '00' + (el.dataset.suffix || ''); });
+    if('IntersectionObserver' in window){
+      var so = new IntersectionObserver(function(es){
+        if(es[0].isIntersecting){ so.disconnect(); startCounters(); }
+      }, { threshold: 0.4 });
+      so.observe(stats);
+    } else { startCounters(); }
+    var projCount = function(){
+      var f = parseInt((document.getElementById('featuredCount') || {}).textContent, 10) || 0;
+      var a = parseInt((document.getElementById('archiveCount') || {}).textContent, 10) || 0;
+      return f + a;
+    };
+    setStat('projects', projCount());
+    window.addEventListener('load', function(){ setStat('projects', projCount()); });
+  }
+
+  /* ---------- GitHub live data ---------- */
+  var setGh = function(key, val){
+    document.querySelectorAll('[data-gh="' + key + '"]').forEach(function(el){ el.textContent = val; });
+  };
+  var esc = function(t){ var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; };
+  var ago = function(iso){
+    var s = (Date.now() - new Date(iso).getTime()) / 1000;
+    var units = [['year', 31536000], ['month', 2592000], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60]];
+    for(var i = 0; i < units.length; i++){
+      var v = Math.floor(s / units[i][1]);
+      if(v >= 1) return v + ' ' + units[i][0] + (v > 1 ? 's' : '') + ' ago';
+    }
+    return 'just now';
+  };
+  var api = 'https://api.github.com/users/' + USER;
+  if(window.fetch){
+    fetch(api).then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); }).then(function(u){
+      setGh('repos', u.public_repos);
+      setGh('followers', u.followers);
+      setGh('since', new Date(u.created_at).getFullYear());
+      setStat('repos', u.public_repos);
+    }).catch(function(){});
+
+    fetch(api + '/repos?per_page=100&sort=pushed').then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); }).then(function(list){
+      list = list.filter(function(r){ return !r.fork; });
+      var tally = {};
+      list.forEach(function(r){ if(r.language) tally[r.language] = (tally[r.language] || 0) + 1; });
+      var top = Object.keys(tally).sort(function(a, b){ return tally[b] - tally[a]; })[0];
+      if(top) setGh('lang', top);
+      var ul = document.getElementById('ghRepos');
+      if(!ul || !list.length) return;
+      ul.innerHTML = list.slice(0, 5).map(function(r){
+        var meta = (r.language ? '<span class="gh-lang-dot"></span>' + esc(r.language) : '') +
+                   (r.description ? (r.language ? ' · ' : '') + esc(r.description) : '');
+        return '<li class="gh-repo"><a href="' + esc(r.html_url) + '" target="_blank" rel="noopener">' +
+               '<span class="gh-repo-name">' + esc(r.name) + '</span>' +
+               '<span class="gh-repo-when">' + ago(r.pushed_at) + '</span>' +
+               (meta ? '<span class="gh-repo-meta">' + meta + '</span>' : '') + '</a></li>';
+      }).join('');
+    }).catch(function(){});
+  }
+
+  /* ---------- Learning pipeline ---------- */
+  var track = document.getElementById('learnTrack');
+  if(track){
+    var steps = track.querySelectorAll('.learn-step');
+    var prog = track.querySelector('.learn-progress');
+    var n = steps.length, idx = -1, timer = null;
+    var paint = function(){
+      steps.forEach(function(st, i){ st.classList.toggle('is-lit', i <= idx); });
+      var pct = idx <= 0 ? 0 : (idx / (n - 1)) * (100 - 100 / 7);
+      prog.style.width = pct + '%';
+      prog.style.opacity = idx < 0 ? 0 : 1;
+    };
+    var loop = function(){
+      idx = idx >= n - 1 ? -1 : idx + 1;
+      paint();
+      timer = setTimeout(loop, idx === n - 1 ? 2400 : (idx === -1 ? 500 : 850));
+    };
+    if(reduced){ idx = n - 1; paint(); }
+    else if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){
+        if(es[0].isIntersecting){ if(!timer) loop(); }
+        else { clearTimeout(timer); timer = null; }
+      }, { threshold: 0.3 }).observe(track);
+    } else { loop(); }
+  }
 })();
 </script>
 
