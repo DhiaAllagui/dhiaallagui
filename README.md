@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./readme-assets/header.svg" width="100%" alt="Mohamed Dhia Allagui — Creative Developer &amp; Designer" />
+<img src="./readme-assets/header.svg?v=lime-1" width="100%" alt="Mohamed Dhia Allagui — Creative Developer &amp; Designer" />
 
 <br/>
 
@@ -16,7 +16,7 @@ I'm **Mohamed Dhia Allagui**, a 4th-year Software Systems Architecture student a
 
 I love turning ideas into **well-structured systems**: clean APIs, solid data models and code that's easy to grow. Every project is a chance to level up, from classroom assignments to real-world apps. 🚀
 
-<img src="./readme-assets/terminal.svg" width="100%" alt="neofetch-style terminal with my profile" />
+<img src="./readme-assets/terminal.svg?v=lime-1" width="100%" alt="neofetch-style terminal with my profile" />
 
 ## 🛠️ Tech stack
 
@@ -51,11 +51,11 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 ## 🏗️ What I build
 
-<img src="./readme-assets/architecture.svg" width="100%" alt="Animated architecture diagram: web and mobile clients, REST API, backend services, media pipeline, auth &amp; security and databases" />
+<img src="./readme-assets/architecture.svg?v=lime-1" width="100%" alt="Animated architecture diagram: web and mobile clients, REST API, backend services, media pipeline, auth &amp; security and databases" />
 
 ## 📚 Currently learning
 
-<img src="./readme-assets/pipeline.svg" width="100%" alt="Animated learning pipeline" />
+<img src="./readme-assets/pipeline.svg?v=lime-1" width="100%" alt="Animated learning pipeline" />
 
 ## 📊 GitHub stats
 
@@ -87,4 +87,4 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <br/>
 
-<img src="./readme-assets/footer.svg" width="100%" alt="“Design it simple. Build it solid. Make it scale.”" />
+<img src="./readme-assets/footer.svg?v=lime-1" width="100%" alt="“Design it simple. Build it solid. Make it scale.”" />
