@@ -14,9 +14,9 @@
 .pulse{animation:pulse 2.2s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
 </style>
-<defs><clipPath id="fc"><rect width="1000" height="190" rx="18"/></clipPath><linearGradient id="qg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient><linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<defs><clipPath id="fc"><rect width="1000" height="190" rx="18"/></clipPath><linearGradient id="qg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dde03f"/><stop offset=".5" stop-color="#f5f5f5"/><stop offset="1" stop-color="#a6a82e"/></linearGradient><linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dde03f"/><stop offset=".5" stop-color="#a6a82e"/><stop offset="1" stop-color="#dde03f"/></linearGradient></defs>
 <g clip-path="url(#fc)">
-<rect width="1000" height="190" fill="#0b1020"/>
+<rect width="1000" height="190" fill="#0b0b0b"/>
 <circle cx="916" cy="60" r="1.1" fill="#fff" class="pulse" style="animation-delay:1.8s;animation-duration:2.5s"/>
 <circle cx="787" cy="19" r="0.9" fill="#fff" class="pulse" style="animation-delay:0.3s;animation-duration:4.0s"/>
 <circle cx="690" cy="13" r="1.6" fill="#fff" class="pulse" style="animation-delay:2.9s;animation-duration:3.6s"/>
@@ -52,7 +52,7 @@
 <path d="M0 150Q125.0 138 250.0 150T500.0 150T750.0 150T1000.0 150T1250.0 150T1500.0 150T1750.0 150T2000.0 150T2250.0 150V200H0Z" fill="url(#wg)" opacity="0.28"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="14s" repeatCount="indefinite"/></path>
 <path d="M0 162Q62.5 154 125.0 162T250.0 162T375.0 162T500.0 162T625.0 162T750.0 162T875.0 162T1000.0 162T1125.0 162T1250.0 162T1375.0 162T1500.0 162T1625.0 162T1750.0 162T1875.0 162T2000.0 162T2125.0 162T2250.0 162V200H0Z" fill="url(#wg)" opacity="0.55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="7s" repeatCount="indefinite"/></path>
 <text x="500" y="66" text-anchor="middle" class="sans rise" font-size="24" font-style="italic" font-weight="600" fill="url(#qg)">“Design it simple. Build it solid. Make it scale.”</text>
-<text x="500" y="98" text-anchor="middle" class="mono rise" style="animation-delay:.3s" font-size="13" fill="#64748b">— Mohamed Dhia Allagui · thanks for stopping by ✦</text>
+<text x="500" y="98" text-anchor="middle" class="mono rise" style="animation-delay:.3s" font-size="13" fill="#7c7c7c">— Mohamed Dhia Allagui · thanks for stopping by ✦</text>
 </g>
-<rect x="0.5" y="0.5" width="999" height="189" rx="18" fill="none" stroke="#2a3654"/>
+<rect x="0.5" y="0.5" width="999" height="189" rx="18" fill="none" stroke="#2c2c2c"/>
 </svg>

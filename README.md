@@ -4,9 +4,9 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=DhiaAllagui&label=Profile%20views&color=22d3ee&style=for-the-badge" alt="profile views" />
-<a href="https://github.com/DhiaAllagui?tab=followers"><img src="https://img.shields.io/github/followers/DhiaAllagui?label=Followers&style=for-the-badge&color=a78bfa&labelColor=0b1020&logo=github" alt="followers" /></a>
-<img src="https://img.shields.io/badge/open_to_internships-34d399?style=for-the-badge&labelColor=0b1020" alt="open to internships" />
+<img src="https://komarev.com/ghpvc/?username=DhiaAllagui&label=Profile%20views&color=dde03f&style=for-the-badge" alt="profile views" />
+<a href="https://github.com/DhiaAllagui?tab=followers"><img src="https://img.shields.io/github/followers/DhiaAllagui?label=Followers&style=for-the-badge&color=dde03f&labelColor=0b0b0b&logo=github" alt="followers" /></a>
+<img src="https://img.shields.io/badge/open_to_internships-dde03f?style=for-the-badge&labelColor=0b0b0b" alt="open to internships" />
 
 </div>
 
@@ -61,13 +61,13 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DhiaAllagui&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&ring_color=22d3ee&bg_color=0b1020&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhiaAllagui&layout=compact&langs_count=8&bg_color=0b1020&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=DhiaAllagui&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&ring_color=dde03f&bg_color=0b0b0b&title_color=dde03f&icon_color=dde03f&text_color=c4c4c4&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhiaAllagui&layout=compact&langs_count=8&bg_color=0b0b0b&title_color=dde03f&icon_color=dde03f&text_color=c4c4c4&hide_border=true" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=DhiaAllagui&hide_border=true&background=0b1020&stroke=1e293b&ring=22d3ee&fire=f472b6&currStreakLabel=22d3ee&sideLabels=a78bfa&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=DhiaAllagui&hide_border=true&background=0b0b0b&stroke=2c2c2c&ring=dde03f&fire=dde03f&currStreakLabel=dde03f&sideLabels=f5f5f5&currStreakNum=f5f5f5&sideNums=f5f5f5&dates=7c7c7c" alt="GitHub streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake-lime.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/github-snake.svg" />
 </picture>
@@ -78,10 +78,10 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/med-dhia-allagui-80123a280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:allaguimeddhia@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://dhiaallagui.github.io/dhiaallagui/"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/DhiaAllagui"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/med-dhia-allagui-80123a280/"><img src="https://img.shields.io/badge/LinkedIn-dde03f?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:allaguimeddhia@gmail.com"><img src="https://img.shields.io/badge/Email-dde03f?style=for-the-badge&logo=gmail&logoColor=0b0b0b" alt="Email" /></a>
+<a href="https://dhiaallagui.github.io/dhiaallagui/"><img src="https://img.shields.io/badge/Portfolio-dde03f?style=for-the-badge&logo=googlechrome&logoColor=0b0b0b" alt="Portfolio" /></a>
+<a href="https://github.com/DhiaAllagui"><img src="https://img.shields.io/badge/GitHub-0b0b0b?style=for-the-badge&logo=github&logoColor=dde03f" alt="GitHub" /></a>
 
 </div>
 
