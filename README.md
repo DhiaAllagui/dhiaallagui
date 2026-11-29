@@ -66,8 +66,6 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <img src="https://streak-stats.demolab.com?user=DhiaAllagui&hide_border=true&background=0b1020&stroke=1e293b&ring=22d3ee&fire=f472b6&currStreakLabel=22d3ee&sideLabels=a78bfa&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DhiaAllagui&bg_color=0b1020&color=a78bfa&line=22d3ee&point=f472b6&area=true&area_color=22d3ee&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" />
-
 
 </div>
 
