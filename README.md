@@ -61,8 +61,8 @@ I love turning ideas into **well-structured systems**: clean APIs, solid data mo
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DhiaAllagui&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&ring_color=dde03f&bg_color=0b0b0b&title_color=dde03f&icon_color=dde03f&text_color=c4c4c4&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhiaAllagui&layout=compact&langs_count=8&bg_color=0b0b0b&title_color=dde03f&icon_color=dde03f&text_color=c4c4c4&hide_border=true" alt="Top languages" />
+<img height="180" src="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/DhiaAllagui/DhiaAllagui/output/top-langs.svg" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=DhiaAllagui&hide_border=true&background=0b0b0b&stroke=2c2c2c&ring=dde03f&fire=dde03f&currStreakLabel=dde03f&sideLabels=f5f5f5&currStreakNum=f5f5f5&sideNums=f5f5f5&dates=7c7c7c" alt="GitHub streak" />
 
